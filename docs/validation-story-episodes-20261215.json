@@ -1,0 +1,1122 @@
+{
+  "inputs": {
+    "snack": {
+      "clip": "偷吃被发现",
+      "source_sha256": "ed008ebd656bc77c691a94ffb24e733423f451e2647e1b79afec6a5dd7d2fb09",
+      "frame_count": 289,
+      "source_duration_ms": 12017,
+      "master_ledger_sha256": "94f8228157bfa05d82382e1f3cd9bfb67f2792423b8552cd9233ac32170c75bc",
+      "source_timestamps_sha256": "ba7b05c4d4635f6e66d83db8c354233b20199865345e649ee0b11e47fbe49f03",
+      "matte": "format=yuva444p,chromakey=0x0f7e50:0.08:0.04,format=rgba,despill=type=green:mix=1:green=-1",
+      "first_frame": "e4f446ccde5d1100dd1ecda8c589af3f1bd963ceafc221f9de6c44503b231de1",
+      "last_frame": "c644b8fe135cc4bf00a39e8d158966d726d6e44ee2539a8ef7510072bb90f4dc",
+      "raw_margin_ltrb": [
+        0.23645833333333333,
+        0.021875,
+        0.19583333333333333,
+        0.013541666666666667
+      ],
+      "raw_edge_frames": [],
+      "raw_safe": false,
+      "source_cuts": {
+        "enter": [
+          0,
+          35
+        ],
+        "loop": [
+          35,
+          111
+        ],
+        "hide": [
+          114,
+          179
+        ],
+        "empty": [
+          180,
+          266
+        ],
+        "exit": [
+          266,
+          289
+        ]
+      },
+      "click": [
+        18,
+        51
+      ],
+      "source_seams": [
+        {
+          "frames": [
+            34,
+            35
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            110,
+            35
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            110,
+            180
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            265,
+            266
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            110,
+            114
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            178,
+            266
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            0,
+            288
+          ],
+          "ok": true,
+          "reason": ""
+        }
+      ],
+      "source_standing_issues": [],
+      "alpha_preserved": true,
+      "crop_preserved": true,
+      "outside_active_mask": 0,
+      "active_canvas_contacts": 0,
+      "notes": "吃饼干和藏袋的动作清楚。藏袋后又拿回袋子，倒空后地上有碎屑，共用收尾时要留意脚边。",
+      "published": false,
+      "previews": {
+        "empty": {
+          "frames": 372,
+          "webp_frames": 372,
+          "duration_ms": 15482,
+          "sha256": "68ead10fd50ab788db606be2abf7035b6354f4b2c4d894bac8917da3f4596113"
+        },
+        "hide": {
+          "frames": 351,
+          "webp_frames": 351,
+          "duration_ms": 14616,
+          "sha256": "29de29f4bbd2144e97bf12054224ab2492a981fc6b00236cef87203ef0a03e43"
+        }
+      }
+    },
+    "fishing": {
+      "clip": "钓到了什么",
+      "source_sha256": "85f9d9e901dcab1ab391d2964d5d22025c8d5d96bbbc1c094f23d9b50cfc1d3b",
+      "frame_count": 361,
+      "source_duration_ms": 15017,
+      "master_ledger_sha256": "a7eaa64949dc2e0a1499ff5673c361335bdf0efaa9e2c4d9ab43e6260c2fdd42",
+      "source_timestamps_sha256": "295514bc11edfa2165ca5d88c6b99998233823fc95874cc2d2bdef8a1fe3f0e3",
+      "matte": "format=yuva444p,chromakey=0x0c7a4d:0.08:0.04,format=rgba,despill=type=green:mix=1:green=-1",
+      "first_frame": "0b9179c15502376cdef2314b630c77e02d3d48cd31ab4c8dd1cf13a5cdcadfe1",
+      "last_frame": "a66f34486706a4a92eb6c862b41e65465918baba9566ce72658204fe40922098",
+      "raw_margin_ltrb": [
+        0.046875,
+        0.0,
+        0.019791666666666666,
+        0.0010416666666666667
+      ],
+      "raw_edge_frames": [
+        36
+      ],
+      "raw_safe": false,
+      "source_cuts": {
+        "enter": [
+          0,
+          62
+        ],
+        "loop": [
+          62,
+          114
+        ],
+        "fish": [
+          116,
+          166
+        ],
+        "boot": [
+          169,
+          200
+        ],
+        "nothing": [
+          201,
+          267
+        ],
+        "heart": [
+          270,
+          342
+        ],
+        "exit": [
+          342,
+          361
+        ]
+      },
+      "click": null,
+      "source_seams": [
+        {
+          "frames": [
+            61,
+            62
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            113,
+            62
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            113,
+            116
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            165,
+            342
+          ],
+          "ok": false,
+          "reason": "Silhouette mismatch"
+        },
+        {
+          "frames": [
+            113,
+            169
+          ],
+          "ok": false,
+          "reason": "Foot drift"
+        },
+        {
+          "frames": [
+            199,
+            342
+          ],
+          "ok": false,
+          "reason": "Silhouette mismatch"
+        },
+        {
+          "frames": [
+            113,
+            201
+          ],
+          "ok": false,
+          "reason": "Foot drift"
+        },
+        {
+          "frames": [
+            266,
+            342
+          ],
+          "ok": false,
+          "reason": "Silhouette mismatch"
+        },
+        {
+          "frames": [
+            113,
+            270
+          ],
+          "ok": false,
+          "reason": "Foot drift"
+        },
+        {
+          "frames": [
+            341,
+            342
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            0,
+            360
+          ],
+          "ok": true,
+          "reason": ""
+        }
+      ],
+      "source_standing_issues": [
+        "双脚水平零平移",
+        "轮廓缘没有只在一帧里突跳"
+      ],
+      "alpha_preserved": true,
+      "crop_preserved": true,
+      "outside_active_mask": 0,
+      "active_canvas_contacts": 0,
+      "notes": "甩竿时浮漂触顶。旧鞋落水后没有消失，空手和爱心两个结局都有鞋留在水里，收竿较突然。",
+      "published": false,
+      "recut": {
+        "count": 440,
+        "ranges": {
+          "enter": [
+            0,
+            54
+          ],
+          "loop": [
+            54,
+            150
+          ],
+          "fish": [
+            150,
+            200
+          ],
+          "boot": [
+            200,
+            229
+          ],
+          "nothing": [
+            229,
+            354
+          ],
+          "heart": [
+            354,
+            421
+          ],
+          "exit": [
+            421,
+            440
+          ]
+        },
+        "map_sha256": "cbc9bc2f4919244c7e5d61071d7aea6d151a3364c5e88eda69e64c2629c79d29",
+        "seams": [
+          {
+            "frames": [
+              53,
+              54
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              149,
+              54
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              149,
+              150
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              199,
+              421
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              149,
+              200
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              228,
+              421
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              149,
+              229
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              353,
+              421
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              149,
+              354
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              420,
+              421
+            ],
+            "ok": true,
+            "reason": ""
+          },
+          {
+            "frames": [
+              0,
+              439
+            ],
+            "ok": true,
+            "reason": ""
+          }
+        ],
+        "raw_safe": false,
+        "plate_sha256": "2bd780b75d7f0a437556193d97116f717222c5be0dd501e6982713dbb1f69bc2",
+        "note": "原片帧 186 的空水面清除旧鞋。54–102 往复等待，空钩单独往复。每个结局的最后五帧与 337–341 淡化交接。"
+      },
+      "previews": {
+        "fish": {
+          "sha256": "cb6665af412e759f0d3f4bfa1b297113cd528f42b9dc9c551b2eef6c8a87c498",
+          "frames": 411,
+          "duration_ms": 17101
+        },
+        "boot": {
+          "sha256": "ea40253ca76cabf1538b28f9185d2b979be139cbb640d37457de6b7a21605153",
+          "frames": 390,
+          "duration_ms": 16233
+        },
+        "nothing": {
+          "sha256": "6e5cfa0a52b6abb71f6dc21b5c6bbf8c30933f25cd45559048f6852d23a89de4",
+          "frames": 486,
+          "duration_ms": 20233
+        },
+        "heart": {
+          "sha256": "55cd765f05414929ad24a579b3762df5d1de47cc2acac178ab2c20d75d94d6c3",
+          "frames": 428,
+          "duration_ms": 17817
+        }
+      }
+    },
+    "reading": {
+      "clip": "看书拿反了",
+      "source_sha256": "a91206fdb2ef4c227b7b03e00ffcd1c282d26aac270e489a15b913f0470597b6",
+      "frame_count": 289,
+      "source_duration_ms": 12017,
+      "master_ledger_sha256": "13c11c7fd712ea64f836be152f44e9d7a9e07b060bff226d4abfd5cef7ec60c0",
+      "source_timestamps_sha256": "ba7b05c4d4635f6e66d83db8c354233b20199865345e649ee0b11e47fbe49f03",
+      "matte": "format=yuva444p,chromakey=0x0d7c4f:0.08:0.04,format=rgba,despill=type=green:mix=1:green=-1",
+      "first_frame": "8e2d9a428521ce28550d1dafb7397dd68438f9f3aef22f37611f047df6d7fd7f",
+      "last_frame": "d43b7047ca730a43aefd050060614fd64e8dab0e2448d5f508d0c9d0a568b52c",
+      "raw_margin_ltrb": [
+        0.24270833333333333,
+        0.03229166666666667,
+        0.246875,
+        0.029166666666666667
+      ],
+      "raw_edge_frames": [],
+      "raw_safe": false,
+      "source_cuts": {
+        "enter": [
+          0,
+          53
+        ],
+        "loop": [
+          53,
+          106
+        ],
+        "upside_down": [
+          107,
+          191
+        ],
+        "close": [
+          192,
+          219
+        ],
+        "exit": [
+          219,
+          289
+        ]
+      },
+      "click": null,
+      "source_seams": [
+        {
+          "frames": [
+            52,
+            53
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            105,
+            53
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            105,
+            192
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            218,
+            219
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            105,
+            107
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            190,
+            219
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            0,
+            288
+          ],
+          "ok": true,
+          "reason": ""
+        }
+      ],
+      "source_standing_issues": [],
+      "alpha_preserved": true,
+      "crop_preserved": true,
+      "outside_active_mask": 0,
+      "active_canvas_contacts": 0,
+      "notes": "注意封面白兔的方向。拿反后有明显的惊讶和翻书动作，转正过程较快。",
+      "published": false,
+      "previews": {
+        "close": {
+          "frames": 309,
+          "webp_frames": 309,
+          "duration_ms": 12834,
+          "sha256": "03cdedaa3a8c44274c4e3a943f2ec3d70e403ea27277b48b41190f7b8ce02191"
+        },
+        "upside_down": {
+          "frames": 366,
+          "webp_frames": 366,
+          "duration_ms": 15201,
+          "sha256": "13504ca3725ac495d6fa7d49979abb0d713389cdf7bbeff37b7c766038b3f1a2"
+        }
+      }
+    },
+    "gaming": {
+      "clip": "再玩最后一局",
+      "source_sha256": "3a7c37487841319039504989b327b3325179163c47615e5065fa71bc482a7785",
+      "frame_count": 289,
+      "source_duration_ms": 12017,
+      "master_ledger_sha256": "f2d368ca26b29b82fd78853b766a3f90341cdcbbf7b5bb00b87e1b5a8bda9eaf",
+      "source_timestamps_sha256": "ba7b05c4d4635f6e66d83db8c354233b20199865345e649ee0b11e47fbe49f03",
+      "matte": "format=yuva444p,chromakey=0x0c7c4d:0.08:0.04,format=rgba,despill=type=green:mix=1:green=-1",
+      "first_frame": "d1f49ac6615339f7a9c266cfd05ca5c1b4d3e641687f4cc49b431db8a7c07a15",
+      "last_frame": "e07ddc39f5ac1dc93fa33385a18d983a21aba652ae6828231def7fede6c5c053",
+      "raw_margin_ltrb": [
+        0.23958333333333334,
+        0.03229166666666667,
+        0.234375,
+        0.040625
+      ],
+      "raw_edge_frames": [],
+      "raw_safe": false,
+      "source_cuts": {
+        "enter": [
+          0,
+          31
+        ],
+        "loop": [
+          31,
+          143
+        ],
+        "win": [
+          144,
+          174
+        ],
+        "lose": [
+          174,
+          250
+        ],
+        "exit": [
+          250,
+          289
+        ]
+      },
+      "click": null,
+      "source_seams": [
+        {
+          "frames": [
+            30,
+            31
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            142,
+            31
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            142,
+            144
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            173,
+            250
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            142,
+            174
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            249,
+            250
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            0,
+            288
+          ],
+          "ok": true,
+          "reason": ""
+        }
+      ],
+      "source_standing_issues": [],
+      "alpha_preserved": true,
+      "crop_preserved": true,
+      "outside_active_mask": 0,
+      "active_canvas_contacts": 0,
+      "notes": "赢了会举起掌机。输了以后只短暂靠近，反差偏小，掌机屏幕朝向观众。",
+      "published": false,
+      "previews": {
+        "win": {
+          "frames": 436,
+          "webp_frames": 436,
+          "duration_ms": 18151,
+          "sha256": "fe696b7730125830abef956770a3da558794282261ad9466c2ec264ae1ca2752"
+        },
+        "lose": {
+          "frames": 482,
+          "webp_frames": 482,
+          "duration_ms": 20068,
+          "sha256": "433754e5b5e6df0c05964e5c53f30f565b1f67d2cede100708d13b2afc4d4aaa"
+        }
+      }
+    },
+    "drawing": {
+      "clip": "画给你看",
+      "source_sha256": "d0c94d0375b40f74ddc7cb8190ea8da60748f4664b98db3cd856a48703c2f18f",
+      "frame_count": 289,
+      "source_duration_ms": 12017,
+      "master_ledger_sha256": "c9db8bb8a69f13a53b614768c75d6e875b48b4aa51e074c48d1612337bb32864",
+      "source_timestamps_sha256": "ba7b05c4d4635f6e66d83db8c354233b20199865345e649ee0b11e47fbe49f03",
+      "matte": "format=yuva444p,chromakey=0x0f7c4f:0.08:0.04,format=rgba,despill=type=green:mix=1:green=-1",
+      "first_frame": "195e015045d54852aa68d09b21b5a548769161bf4d984fbe62af6b3bfa0fe071",
+      "last_frame": "5d1e95d60fb9b6d89efd056c9c17580325da1c0b09532b3c889371709a675a90",
+      "raw_margin_ltrb": [
+        0.24895833333333334,
+        0.034375,
+        0.24166666666666667,
+        0.040625
+      ],
+      "raw_edge_frames": [],
+      "raw_safe": false,
+      "source_cuts": {
+        "enter": [
+          0,
+          38
+        ],
+        "loop": [
+          38,
+          84
+        ],
+        "picture": [
+          94,
+          168
+        ],
+        "heart": [
+          168,
+          256
+        ],
+        "exit": [
+          256,
+          289
+        ]
+      },
+      "click": null,
+      "source_seams": [
+        {
+          "frames": [
+            37,
+            38
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            83,
+            38
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            83,
+            94
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            167,
+            256
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            83,
+            168
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            255,
+            256
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            0,
+            288
+          ],
+          "ok": true,
+          "reason": ""
+        }
+      ],
+      "source_standing_issues": [],
+      "alpha_preserved": true,
+      "crop_preserved": true,
+      "outside_active_mask": 0,
+      "active_canvas_contacts": 0,
+      "notes": "太阳和爱心两个图案清楚。留意翻画板时的笔尖，回到手持画板的角度略有变化。",
+      "published": false,
+      "previews": {
+        "picture": {
+          "frames": 283,
+          "webp_frames": 283,
+          "duration_ms": 11767,
+          "sha256": "12fd958a78fbb316ed90570376dcb5f49107112c5dc86daba0c4e72fe239ceed"
+        },
+        "heart": {
+          "frames": 297,
+          "webp_frames": 297,
+          "duration_ms": 12351,
+          "sha256": "65e1025acc5c462ac2db54eb064d10a2b12a00e34093b4e5589cfa924d50d374"
+        }
+      }
+    },
+    "music": {
+      "clip": "听见喜欢的歌",
+      "source_sha256": "b47e76512993fdcb4cc57d11a0e33f59946b68baee0ebde0e1729f4599d1c404",
+      "frame_count": 193,
+      "source_duration_ms": 8017,
+      "master_ledger_sha256": "66b58a78df1ed6918d6bd17f3b5ace92ecce17d7b6be9199ad92819adeaadf91",
+      "source_timestamps_sha256": "29ad51fbf767a6996486ad89d1946fe198a7766ad9af0f6c08c12dcfa58f2b78",
+      "matte": "format=yuva444p,chromakey=0x107e50:0.08:0.04,format=rgba,despill=type=green:mix=1:green=-1",
+      "first_frame": "18a1d789e74fa89c02cba22a64c5a2bfef0bd10e71628937df37460e3351a1e7",
+      "last_frame": "26eb1bd691ab109e6e9a12263319eb65651bd6503815bbe4b3ead6d987106194",
+      "raw_margin_ltrb": [
+        0.17083333333333334,
+        0.017708333333333333,
+        0.153125,
+        0.030208333333333334
+      ],
+      "raw_edge_frames": [],
+      "raw_safe": false,
+      "source_cuts": {
+        "enter": [
+          0,
+          40
+        ],
+        "loop": [
+          40,
+          134
+        ],
+        "nod": [
+          135,
+          170
+        ],
+        "exit": [
+          170,
+          193
+        ]
+      },
+      "click": null,
+      "source_seams": [
+        {
+          "frames": [
+            39,
+            40
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            133,
+            40
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            133,
+            135
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            169,
+            170
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            0,
+            192
+          ],
+          "ok": true,
+          "reason": ""
+        }
+      ],
+      "source_standing_issues": [],
+      "alpha_preserved": true,
+      "crop_preserved": true,
+      "outside_active_mask": 0,
+      "active_canvas_contacts": 0,
+      "notes": "两边摇摆清楚。耳机淡出时有少量闪光，摘下后的点头幅度很小。",
+      "published": false,
+      "previews": {
+        "nod": {
+          "frames": 380,
+          "webp_frames": 380,
+          "duration_ms": 15799,
+          "sha256": "370290fa2d729cac316036148d82165b69352a125a87430a9dd884b355c12a05"
+        }
+      }
+    },
+    "study": {
+      "clip": "和你一起专心",
+      "source_sha256": "663c81df034b0199ed774e9e4cd524cad3614a0de2cd4bcc1f617c72f9bf05b0",
+      "frame_count": 241,
+      "source_duration_ms": 10017,
+      "master_ledger_sha256": "bdd83fcbe78cf2a817ea81c6d9dc68bbd923be54709e5f056bcf7611b990ba9c",
+      "source_timestamps_sha256": "58a18966a91b5cce53bd5e81f12520472e6a85baaadf0c59939e6fa2560beec1",
+      "matte": "format=yuva444p,chromakey=0x127d4f:0.08:0.04,format=rgba,despill=type=green:mix=1:green=-1",
+      "first_frame": "9be132100e37a1e873cc857f56580888ac736106ad24c6c417b5cd74d4e0d7be",
+      "last_frame": "04595287b72c415b90b00169c3a180102a7139fd773d2f645c64e46a358ae2b7",
+      "raw_margin_ltrb": [
+        0.175,
+        0.015625,
+        0.19375,
+        0.007291666666666667
+      ],
+      "raw_edge_frames": [],
+      "raw_safe": false,
+      "source_cuts": {
+        "enter": [
+          0,
+          38
+        ],
+        "loop": [
+          38,
+          142
+        ],
+        "stretch": [
+          143,
+          212
+        ],
+        "exit": [
+          212,
+          241
+        ]
+      },
+      "click": null,
+      "source_seams": [
+        {
+          "frames": [
+            37,
+            38
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            141,
+            38
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            141,
+            143
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            211,
+            212
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            0,
+            240
+          ],
+          "ok": true,
+          "reason": ""
+        }
+      ],
+      "source_standing_issues": [],
+      "alpha_preserved": true,
+      "crop_preserved": true,
+      "outside_active_mask": 0,
+      "active_canvas_contacts": 0,
+      "notes": "低头写字、抬头思考、翻页和伸懒腰较完整。收桌时有少量光点，持笔的小手形状有变化。",
+      "published": false,
+      "previews": {
+        "stretch": {
+          "frames": 448,
+          "webp_frames": 448,
+          "duration_ms": 18635,
+          "sha256": "ef7055b56f3d69b8021131d45d4192f93cd72b3335d11111b130d19f6d415c1b"
+        }
+      }
+    },
+    "sleep": {
+      "clip": "铺好毯子睡一觉",
+      "source_sha256": "7c4ce3ea0a0d2f1997ac3cd52575a8ac0c0ac3a805866a16a42582bdf1db872c",
+      "frame_count": 289,
+      "source_duration_ms": 12017,
+      "master_ledger_sha256": "818569bce350fa875a919c608d60fc7e264deaa7526f773608e1eb12f0ff9ea1",
+      "source_timestamps_sha256": "ba7b05c4d4635f6e66d83db8c354233b20199865345e649ee0b11e47fbe49f03",
+      "matte": "format=yuva444p,chromakey=0x0c7c4d:0.08:0.04,format=rgba,despill=type=green:mix=1:green=-1",
+      "first_frame": "09f4fd00b0769c92b76fd7a675edcb0e7e6eb8f31b11e079e15826b7a939c0be",
+      "last_frame": "6d403200feb159a01bfff26a0db56d1208494204c8f8643eaeedabcc08dc972e",
+      "raw_margin_ltrb": [
+        0.0,
+        0.05,
+        0.014583333333333334,
+        0.04583333333333333
+      ],
+      "raw_edge_frames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "raw_safe": false,
+      "source_cuts": {
+        "enter": [
+          0,
+          93
+        ],
+        "loop": [
+          93,
+          176
+        ],
+        "wake": [
+          177,
+          270
+        ],
+        "exit": [
+          270,
+          289
+        ]
+      },
+      "click": null,
+      "source_seams": [
+        {
+          "frames": [
+            92,
+            93
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            175,
+            93
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            175,
+            177
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            269,
+            270
+          ],
+          "ok": true,
+          "reason": ""
+        },
+        {
+          "frames": [
+            0,
+            288
+          ],
+          "ok": true,
+          "reason": ""
+        }
+      ],
+      "source_standing_issues": [
+        "双脚水平零平移"
+      ],
+      "alpha_preserved": true,
+      "crop_preserved": true,
+      "outside_active_mask": 249,
+      "active_canvas_contacts": 0,
+      "notes": "毯子刚出现时左边贴边。入睡后呼吸起伏较轻，翻身不明显。这里只做了毯子加枕头的一个版本。",
+      "published": false,
+      "previews": {
+        "wake": {
+          "frames": 454,
+          "webp_frames": 454,
+          "duration_ms": 18867,
+          "sha256": "417fec953af798423102cc5dab4503d71705f95c5b44caa74cb8f537683eebcc"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+ "box": [
+  0,
+  0,
+  464,
+  387
+ ],
+ "fps": 1.2,
+ "fit_box": [
+  106,
+  -198,
+  414,
+  352
+ ],
+ "count": 3,
+ "src": "assets/gen/doze_loop/frames\\frame_025.png",
+ "src_size": [
+  640,
+  640
+ ],
+ "src_box": [
+  57,
+  238,
+  464,
+  387
+ ]
+}

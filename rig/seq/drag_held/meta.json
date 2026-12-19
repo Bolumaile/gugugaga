@@ -1,0 +1,27 @@
+{
+ "box": [
+  0,
+  0,
+  350,
+  566
+ ],
+ "fps": 6.13,
+ "fit_box": [
+  18,
+  7,
+  316,
+  560
+ ],
+ "count": 23,
+ "src": "assets/gen/drag_held/frames_no8\\frame_009.png",
+ "src_size": [
+  640,
+  640
+ ],
+ "src_box": [
+  151,
+  25,
+  350,
+  566
+ ]
+}

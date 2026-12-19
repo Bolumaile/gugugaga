@@ -1,0 +1,11 @@
+# tools/ 里那批素材流水线与测量脚本的额外依赖（跑她本身用不到）。
+# 分工提醒：这些在**系统 python** 里齐全，而系统 python 没有 PySide6；
+# 行为闸门（*_wiring_check.py / sched_context_check.py 那批）要 Qt，必须装在同一个环境里。
+# 一把梭：python -m pip install -r requirements-dev.txt
+-r requirements.txt
+scipy>=1.11
+opencv-python>=4.8
+matplotlib>=3.8
+
+# 本地打包与构建契约检查（运行桌宠无需安装）。
+pyinstaller>=6.22.3

@@ -1,0 +1,39 @@
+{
+  "order_back_to_front": [
+    "body",
+    "foot_l",
+    "foot_r",
+    "arm_l",
+    "arm_r",
+    "head",
+    "ex_smile_l",
+    "ex_smile_r",
+    "ex_smirk_l",
+    "ex_smirk_r",
+    "eye_shut_l",
+    "eye_shut_r",
+    "eye_l",
+    "eye_r",
+    "iris_l",
+    "iris_r",
+    "mouth",
+    "scarf",
+    "hat"
+  ],
+  "canvas": [
+    622,
+    1108
+  ],
+  "src_bbox": [
+    23,
+    17,
+    644,
+    1124
+  ],
+  "expr_order": [
+    "ex_smile_l",
+    "ex_smile_r",
+    "ex_smirk_l",
+    "ex_smirk_r"
+  ]
+}

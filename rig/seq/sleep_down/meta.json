@@ -1,0 +1,27 @@
+{
+ "box": [
+  0,
+  0,
+  464,
+  584
+ ],
+ "fps": 6.03,
+ "fit_box": [
+  106,
+  0,
+  414,
+  550
+ ],
+ "count": 16,
+ "src": "assets/gen/sleep_down/frames_move\\frame_010.png",
+ "src_size": [
+  640,
+  640
+ ],
+ "src_box": [
+  57,
+  40,
+  464,
+  584
+ ]
+}

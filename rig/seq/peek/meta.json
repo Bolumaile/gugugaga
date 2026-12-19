@@ -1,0 +1,27 @@
+{
+ "box": [
+  0,
+  0,
+  324,
+  588
+ ],
+ "fps": 6.03,
+ "fit_box": [
+  4,
+  8,
+  316,
+  588
+ ],
+ "count": 29,
+ "src": "assets/gen/peek/frames_no2\\frame_003.png",
+ "src_size": [
+  640,
+  640
+ ],
+ "src_box": [
+  157,
+  27,
+  324,
+  588
+ ]
+}

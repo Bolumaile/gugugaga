@@ -1,0 +1,29 @@
+{
+  "box": [
+    0,
+    0,
+    215,
+    370
+  ],
+  "fps": 24.0748430738111,
+  "count": 193,
+  "src": "f_0001.png",
+  "src_size": [
+    960,
+    960
+  ],
+  "src_box": [
+    228,
+    13,
+    529,
+    911
+  ],
+  "note": "Story trial. All 193 frames retained; common whole-clip transform for 180px display.",
+  "fit_box": [
+    3.2514177693761814,
+    7.716794731064764,
+    197.117202268431,
+    367.9692645444567
+  ],
+  "fit_frame": 193
+}

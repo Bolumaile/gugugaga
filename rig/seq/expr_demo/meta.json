@@ -1,0 +1,15 @@
+{
+ "box": [
+  0,
+  4,
+  448,
+  750
+ ],
+ "fps": 6.0,
+ "count": 4,
+ "src": "frames/out_final\\f_000.png",
+ "src_size": [
+  460,
+  820
+ ]
+}

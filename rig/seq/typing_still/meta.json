@@ -1,0 +1,21 @@
+{
+ "box": [
+  0,
+  0,
+  702,
+  1328
+ ],
+ "fps": 5.0,
+ "count": 3,
+ "src": "assets/ref/typing_frames\\f_0.png",
+ "src_size": [
+  1536,
+  1536
+ ],
+ "src_box": [
+  418,
+  80,
+  702,
+  1328
+ ]
+}

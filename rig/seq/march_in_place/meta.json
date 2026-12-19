@@ -1,0 +1,29 @@
+{
+  "box": [
+    0,
+    0,
+    275,
+    500
+  ],
+  "fps": 24.099722991689752,
+  "count": 145,
+  "src": "f_0001.png",
+  "src_size": [
+    960,
+    960
+  ],
+  "src_box": [
+    233,
+    27,
+    490,
+    891
+  ],
+  "note": "User-approved trial. Full frame count/time preserved; common resize for faster loading.",
+  "fit_box": [
+    7.295918367346938,
+    15.712682379349046,
+    263.7755102040816,
+    495.51066217732887
+  ],
+  "fit_frame": 1
+}
