@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 54" width="256" height="54" role="img" aria-labelledby="title">
+  <title id="title">下载 Windows 64 位版</title>
+  <defs>
+    <linearGradient id="plum" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#59429c"/>
+      <stop offset="1" stop-color="#884279"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="254" height="52" rx="15" fill="url(#plum)" stroke="#a088cc"/>
+  <path transform="translate(-4 0)" d="M32 16v15m-6-6 6 6 6-6m-15 6v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif" text-anchor="middle" fill="#fff">
+    <text x="113" y="33" font-size="16" font-weight="650">下载 Windows 版</text>
+    <rect x="189" y="14" width="49" height="26" rx="8" fill="#fff" fill-opacity=".17"/>
+    <text x="214" y="32" font-size="13" font-weight="600">64 位</text>
+  </g>
+</svg>
